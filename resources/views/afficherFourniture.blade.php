@@ -7,7 +7,6 @@
     <h4 class="mb-4">Liste des demandes de fournitures</h4>
 
     <div class="table-responsive">
-        <!-- table-sm sur mobile (via style pour garder le hover propre) -->
         <table class="table table-striped table-hover align-middle table-sm table-md-normal">
             <thead class="table-dark">
                 <tr>
@@ -32,7 +31,6 @@
                             </span>
                         </td>
                         <td class="text-end">
-                            <!-- d-flex horizontal sur mobile aussi pour gagner de la hauteur -->
                             <div class="d-flex gap-1 justify-content-end">
                                 <a href="{{ route('modifierFourniture', $fourniture->id) }}" class="btn btn-sm btn-warning px-2 py-1" title="Modifier">
                                     <i class="fas fa-pen"></i><span class="d-none d-md-inline ms-1">Modifier</span>
@@ -55,7 +53,6 @@
     </div>
 </div>
 
-{{-- Toutes les modales, en dehors du tableau --}}
 @foreach ($fournitures as $fourniture)
     <div class="modal fade" id="confirmSuppression{{ $fourniture->id }}" tabindex="-1">
         <div class="modal-dialog">

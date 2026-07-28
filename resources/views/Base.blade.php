@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>@yield('titre', 'Gestion des Fournitures')</title>
 
-    <!-- MDBootstrap CSS (hébergé localement) -->
     <link href="{{ asset('vendor/mdb/mdb.min.css') }}" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
@@ -86,7 +85,6 @@
         @yield('contenu')
     </div>
 
-    <!-- MDBootstrap JS (hébergé localement, plus de dépendance CDN externe) -->
     <script src="{{ asset('vendor/mdb/mdb.umd.min.js') }}"></script>
 </body>
 </html>
